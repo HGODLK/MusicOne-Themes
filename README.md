@@ -9,8 +9,7 @@ MusicOne-Themes/
 ├─ index.json          # 主题市场总索引
 └─ themes/
    └─ <theme-id>/
-      ├─ package.mscs           # 主题包，单文件上限 20 MB
-      └─ preview-<form>.webp    # 各形态预览图（可选，建议 ≤ 500 KB）
+      └─ package.mscs           # 主题包，单文件上限 20 MB
 ```
 
 ## 基本约定
@@ -29,8 +28,8 @@ MusicOne-Themes/
 | `id` | 与包内清单 `id` 一致，用于判断是否已安装 |
 | `type` | `player`（播放页），预留 `home` |
 | `name` / `author` / `description` / `version` | 展示信息 |
+| `github` | 作者的 GitHub 账号，用作头像与主页链接；模型作品填厂商官方账号 |
 | `forms` | 支持的形态：`phonePortrait`、`phoneLandscape`、`phoneLandscapeReverse`、`tabletPortrait`、`tabletLandscape` |
 | `size` / `sha256` | 包大小与校验值，sha256 变化即视为有更新 |
 | `url` | 包的相对路径 |
-| `previews` | 形态 → 预览图相对路径 |
 | `minAppVersion` / `updatedAt` | 最低应用版本与更新日期 |
