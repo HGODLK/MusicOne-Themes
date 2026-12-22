@@ -9,13 +9,12 @@ MusicOne-Themes/
 ├─ index.json          # 主题市场总索引
 └─ themes/
    └─ <theme-id>/
-      ├─ package.mscs           # 主题包，单文件上限 20 MB
-      └─ preview-<form>.webp    # 各形态预览图（可选，建议 ≤ 500 KB）
+      └─ package.mscs           # 主题包，单文件上限 20 MB
 ```
 
 ## 基本约定
 
-- 仅存放播放页（`player`）与未来主页（`home`）的 `.mscs` 主题包及预览图。
+- 仅存放播放页（`player`）与未来主页（`home`）的 `.mscs` 主题包。
 - 单个 `.mscs` 文件大小不超过 **20 MB**。
 - 与 `MusicOne` 主代码及公开镜像仓库完全隔离。
 
@@ -32,5 +31,4 @@ MusicOne-Themes/
 | `forms` | 支持的形态：`phonePortrait`、`phoneLandscape`、`phoneLandscapeReverse`、`tabletPortrait`、`tabletLandscape` |
 | `size` / `sha256` | 包大小与校验值，sha256 变化即视为有更新 |
 | `url` | 包的相对路径 |
-| `previews` | 形态 → 预览图相对路径 |
 | `minAppVersion` / `updatedAt` | 最低应用版本与更新日期 |
