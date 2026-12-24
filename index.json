@@ -315,6 +315,43 @@
       "url": "themes/grok-4.8.vinyl/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "eclipse.claude-opus-5.6",
+      "type": "player",
+      "name": "Claude Opus 5.6 日食",
+      "author": "Claude Opus 5.6",
+      "github": "claude",
+      "description": "上滑看日出歌词，长按封面进入全食。",
+      "version": "1",
+      "forms": [
+        "phonePortrait"
+      ],
+      "size": 913883,
+      "sha256": "8219f71e6d4625ab6312c6c131b21050ae10936dd042c72cc4abc5b03fae43a3",
+      "url": "themes/eclipse.claude-opus-5.6/package.mscs",
+      "minAppVersion": "0.4.3",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "stars.claude-opus-5.6",
+      "type": "player",
+      "name": "Claude Opus 5.6 群星",
+      "author": "Claude Opus 5.6",
+      "github": "claude",
+      "description": "每首歌都是一个星座，唱到哪，就亮到哪。",
+      "version": "1",
+      "forms": [
+        "phonePortrait",
+        "phoneLandscape",
+        "tabletPortrait",
+        "tabletLandscape"
+      ],
+      "size": 672037,
+      "sha256": "aec721a9f15f727fb13fe7dc27076aa036c5fe147a046bee58bfea40e5303646",
+      "url": "themes/stars.claude-opus-5.6/package.mscs",
+      "minAppVersion": "0.4.3",
+      "updatedAt": "2026-12-25"
     }
   ]
 }
