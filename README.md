@@ -14,7 +14,7 @@ MusicOne-Themes/
 
 ## 基本约定
 
-- 仅存放播放页（`player`）与未来主页（`home`）的 `.mscs` 主题包及预览图。
+- 仅存放播放页（`player`）与未来主页（`home`）的 `.mscs` 主题包。
 - 单个 `.mscs` 文件大小不超过 **20 MB**。
 - 与 `MusicOne` 主代码及公开镜像仓库完全隔离。
 
