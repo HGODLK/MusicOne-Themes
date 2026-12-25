@@ -33,3 +33,7 @@ MusicOne-Themes/
 | `size` / `sha256` | 包大小与校验值，sha256 变化即视为有更新 |
 | `url` | 包的相对路径 |
 | `minAppVersion` / `updatedAt` | 最低应用版本与更新日期 |
+| `releaseSha256` | 与包哈希相同时，可下载 themes 发布页中的 `<id>--<sha256>.mscs` |
+| `downloads` | 同一 ID 各版附件的累计下载次数，缺失表示尚未统计 |
+
+合入 main 后自动发布并每小时刷新统计。保留旧附件以延续计数。试用和更新也会下载，代理缓存命中与原仓库直链不计入附件下载量。

@@ -1,0 +1,31 @@
+name: 发布主题与更新下载量
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [index.json, 'themes/**', '.github/publish.py', '.github/workflows/themes.yml']
+  schedule:
+    - cron: '23 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: theme-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 .github/publish.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: 仅在统计变化时更新索引
+        run: |
+          git diff --quiet -- index.json && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.json
+          git commit -m '同步主题附件与累计下载量'
+          git push origin HEAD:main
