@@ -330,7 +330,7 @@
       "downloads": 1
     },
     {
-      "id": "grok-4.8.vinyl",
+      "id": "grok-4.7.vinyl",
       "type": "player",
       "name": "Grok 4.7",
       "author": "Grok 4.7",
@@ -340,13 +340,11 @@
       "forms": [
         "phonePortrait"
       ],
-      "size": 2362,
-      "sha256": "c8c8a9bd64c2c28d53c8ca3c6408a8741f0b8cb98574f1b66fac4da7d24df2d6",
-      "url": "themes/grok-4.8.vinyl/package.mscs",
+      "size": 2361,
+      "sha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
+      "url": "themes/grok-4.7.vinyl/package.mscs",
       "minAppVersion": "0.4.3",
-      "updatedAt": "2026-12-21",
-      "releaseSha256": "c8c8a9bd64c2c28d53c8ca3c6408a8741f0b8cb98574f1b66fac4da7d24df2d6",
-      "downloads": 1
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "eclipse.claude-opus-5.6",
