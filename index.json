@@ -344,7 +344,9 @@
       "sha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
       "url": "themes/grok-4.7.vinyl/package.mscs",
       "minAppVersion": "0.4.3",
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2026-12-26",
+      "releaseSha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
+      "downloads": 0
     },
     {
       "id": "eclipse.claude-opus-5.6",
