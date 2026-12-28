@@ -65,7 +65,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7b02e34e3ad9e0749a518a75f216cc5576cbc9e1de49c3f3b0d007e093254b79",
-      "downloads": 38
+      "downloads": 41
     },
     {
       "id": "musicone.classic.lcd",
@@ -151,7 +151,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "2bd98e69ed31958af8cb3bf9f0105fb81cdeb02fdd5b3621649fa860fd4a8d9f",
-      "downloads": 21
+      "downloads": 22
     },
     {
       "id": "liner-notes.gpt-6.2-sol.pressings",
@@ -305,7 +305,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "2a439c7333c7d2d38cf1c7f3d727a5abe5788c8d6f265aac9df57adce4702ebf",
-      "downloads": 16
+      "downloads": 18
     },
     {
       "id": "step5.inkisle.v3",
@@ -367,8 +367,8 @@
       "url": "themes/eclipse.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-28",
-      "releaseSha256": "8219f71e6d4625ab6312c6c131b21050ae10936dd042c72cc4abc5b03fae43a3",
-      "downloads": 45
+      "releaseSha256": "4251ef5c79c29df7cd9847fc823bd53c3debfad2e332c7c4c5f885cbcc89d182",
+      "downloads": 47
     },
     {
       "id": "stars.claude-opus-5.6",
@@ -390,7 +390,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-28",
       "releaseSha256": "854ee7060e19ea9303e98740b9832fa0961b054f551fffbcb2b1c70b43e4eaaa",
-      "downloads": 46
+      "downloads": 47
     }
   ]
 }
