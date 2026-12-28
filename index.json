@@ -21,7 +21,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "25f5ffef076a24da2f58208118ec614567a3fa8047d648b9a41e5a40ddee377e",
-      "downloads": 33
+      "downloads": 34
     },
     {
       "id": "neiye.claude-opus-5.5",
@@ -43,7 +43,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "83dc820ba02204a457a3344d6d40f2ea72d899cb08c575e0b59d67a840dc9af4",
-      "downloads": 24
+      "downloads": 25
     },
     {
       "id": "apple.fluid.gpt-6.3-astra-improved",
@@ -65,7 +65,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7b02e34e3ad9e0749a518a75f216cc5576cbc9e1de49c3f3b0d007e093254b79",
-      "downloads": 41
+      "downloads": 42
     },
     {
       "id": "musicone.classic.lcd",
@@ -106,7 +106,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "8078f1bf2716588a880d3ffcb68f74b8a8db401f680b9197703a0be50e1cb517",
-      "downloads": 25
+      "downloads": 26
     },
     {
       "id": "liubai.minimax-m4.v3",
@@ -327,7 +327,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "42a09caf64e51e0d31af748e97c36b84101ebf6a574d5a51c18b681e6cb8a28d",
-      "downloads": 20
+      "downloads": 21
     },
     {
       "id": "grok-4.7.vinyl",
@@ -346,7 +346,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-26",
       "releaseSha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
-      "downloads": 47
+      "downloads": 48
     },
     {
       "id": "eclipse.claude-opus-5.6",
@@ -367,8 +367,8 @@
       "url": "themes/eclipse.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-28",
-      "releaseSha256": "a1717dbbdcf78f122bfc394f9a880da6fef63d7c11956799526eaeb8733092e9",
-      "downloads": 47
+      "releaseSha256": "93cf4f0ccd116c1facd7023b5a2cb18b017cee719c60b3757ceae7be51f85df1",
+      "downloads": 50
     },
     {
       "id": "stars.claude-opus-5.6",
@@ -389,8 +389,8 @@
       "url": "themes/stars.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-28",
-      "releaseSha256": "3e7e37b89e7a20f03f52c177bf0266d3be9837ea5a5a732785964ceaf361440e",
-      "downloads": 49
+      "releaseSha256": "429a4f410ace6665820c309bda46e2db9ad0ffc7793f6c2ae97357307bbc20b8",
+      "downloads": 53
     }
   ]
 }
