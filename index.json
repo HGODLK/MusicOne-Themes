@@ -21,7 +21,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "25f5ffef076a24da2f58208118ec614567a3fa8047d648b9a41e5a40ddee377e",
-      "downloads": 29
+      "downloads": 30
     },
     {
       "id": "neiye.claude-opus-5.5",
@@ -43,7 +43,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "83dc820ba02204a457a3344d6d40f2ea72d899cb08c575e0b59d67a840dc9af4",
-      "downloads": 20
+      "downloads": 21
     },
     {
       "id": "apple.fluid.gpt-6.3-astra-improved",
@@ -65,7 +65,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7b02e34e3ad9e0749a518a75f216cc5576cbc9e1de49c3f3b0d007e093254b79",
-      "downloads": 34
+      "downloads": 35
     },
     {
       "id": "musicone.classic.lcd",
@@ -84,7 +84,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "504627b6c1dbf7a33c86b25b5488bd0e648e7d35d43b942b9b070656ca12624e",
-      "downloads": 27
+      "downloads": 28
     },
     {
       "id": "liusheng.mimo-v2.6-pro",
@@ -106,7 +106,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "8078f1bf2716588a880d3ffcb68f74b8a8db401f680b9197703a0be50e1cb517",
-      "downloads": 21
+      "downloads": 22
     },
     {
       "id": "liubai.minimax-m4.v3",
@@ -346,7 +346,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-26",
       "releaseSha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
-      "downloads": 39
+      "downloads": 42
     },
     {
       "id": "eclipse.claude-opus-5.6",
@@ -365,7 +365,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-25",
       "releaseSha256": "8219f71e6d4625ab6312c6c131b21050ae10936dd042c72cc4abc5b03fae43a3",
-      "downloads": 41
+      "downloads": 42
     },
     {
       "id": "stars.claude-opus-5.6",
@@ -387,7 +387,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-25",
       "releaseSha256": "aec721a9f15f727fb13fe7dc27076aa036c5fe147a046bee58bfea40e5303646",
-      "downloads": 41
+      "downloads": 42
     }
   ]
 }
