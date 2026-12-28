@@ -21,7 +21,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "25f5ffef076a24da2f58208118ec614567a3fa8047d648b9a41e5a40ddee377e",
-      "downloads": 32
+      "downloads": 33
     },
     {
       "id": "neiye.claude-opus-5.5",
@@ -43,7 +43,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "83dc820ba02204a457a3344d6d40f2ea72d899cb08c575e0b59d67a840dc9af4",
-      "downloads": 23
+      "downloads": 24
     },
     {
       "id": "apple.fluid.gpt-6.3-astra-improved",
@@ -84,7 +84,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "504627b6c1dbf7a33c86b25b5488bd0e648e7d35d43b942b9b070656ca12624e",
-      "downloads": 30
+      "downloads": 31
     },
     {
       "id": "liusheng.mimo-v2.6-pro",
@@ -106,7 +106,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "8078f1bf2716588a880d3ffcb68f74b8a8db401f680b9197703a0be50e1cb517",
-      "downloads": 24
+      "downloads": 25
     },
     {
       "id": "liubai.minimax-m4.v3",
@@ -129,7 +129,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "feee195f294ed77515d70a7441a30df466ede752b7dc218c0f72a77164d71cbc",
-      "downloads": 22
+      "downloads": 24
     },
     {
       "id": "claude-opus-5-5-claude-duet.shuye",
@@ -173,7 +173,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "1095a9beeb84784d0c92d1dab6129fcd6b873643d0bf35279e281db749c978f2",
-      "downloads": 20
+      "downloads": 21
     },
     {
       "id": "yinjian.v3.gemini-4-neon",
@@ -195,7 +195,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "2e68de249e1366cad9300a14d32b9e7a24baaca8ba53803c54b776c3de11767e",
-      "downloads": 26
+      "downloads": 27
     },
     {
       "id": "qwen4max.darkroom-ii",
@@ -217,7 +217,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "4ed217f3540c8f336f62daf9b7115f43688c4682f5eb8939da9693d342171f7e",
-      "downloads": 19
+      "downloads": 20
     },
     {
       "id": "liubai.kimi-k3.1-pro.v3",
@@ -239,7 +239,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "c84640aa061959d2109a34852499dc38c134ccf41cfe932da72de47f7e880541",
-      "downloads": 20
+      "downloads": 22
     },
     {
       "id": "glm-5.4.interlude",
@@ -261,7 +261,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7e6458931dbc78bf011580157086ad831c8c23a192ae3ce662dc690529a6e09a",
-      "downloads": 19
+      "downloads": 20
     },
     {
       "id": "hunyuan4.liner",
@@ -283,7 +283,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "89ca1d155d536557d79c67ce2c3b22835b1fdb47e5a1527034aac189a615bb52",
-      "downloads": 15
+      "downloads": 16
     },
     {
       "id": "doubao-2.2-turbo.adagio",
@@ -327,7 +327,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "42a09caf64e51e0d31af748e97c36b84101ebf6a574d5a51c18b681e6cb8a28d",
-      "downloads": 19
+      "downloads": 20
     },
     {
       "id": "grok-4.7.vinyl",
@@ -346,7 +346,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-26",
       "releaseSha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
-      "downloads": 46
+      "downloads": 47
     },
     {
       "id": "eclipse.claude-opus-5.6",
@@ -367,7 +367,7 @@
       "url": "themes/eclipse.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-28",
-      "releaseSha256": "4251ef5c79c29df7cd9847fc823bd53c3debfad2e332c7c4c5f885cbcc89d182",
+      "releaseSha256": "a1717dbbdcf78f122bfc394f9a880da6fef63d7c11956799526eaeb8733092e9",
       "downloads": 47
     },
     {
@@ -389,8 +389,8 @@
       "url": "themes/stars.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-28",
-      "releaseSha256": "854ee7060e19ea9303e98740b9832fa0961b054f551fffbcb2b1c70b43e4eaaa",
-      "downloads": 47
+      "releaseSha256": "3e7e37b89e7a20f03f52c177bf0266d3be9837ea5a5a732785964ceaf361440e",
+      "downloads": 49
     }
   ]
 }
