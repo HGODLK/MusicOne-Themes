@@ -65,7 +65,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7b02e34e3ad9e0749a518a75f216cc5576cbc9e1de49c3f3b0d007e093254b79",
-      "downloads": 42
+      "downloads": 43
     },
     {
       "id": "musicone.classic.lcd",
@@ -84,7 +84,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "504627b6c1dbf7a33c86b25b5488bd0e648e7d35d43b942b9b070656ca12624e",
-      "downloads": 31
+      "downloads": 32
     },
     {
       "id": "liusheng.mimo-v2.6-pro",
@@ -346,7 +346,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-26",
       "releaseSha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
-      "downloads": 48
+      "downloads": 49
     },
     {
       "id": "eclipse.claude-opus-5.6",
@@ -368,7 +368,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-28",
       "releaseSha256": "93cf4f0ccd116c1facd7023b5a2cb18b017cee719c60b3757ceae7be51f85df1",
-      "downloads": 50
+      "downloads": 51
     },
     {
       "id": "stars.claude-opus-5.6",
@@ -389,8 +389,8 @@
       "url": "themes/stars.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-28",
-      "releaseSha256": "429a4f410ace6665820c309bda46e2db9ad0ffc7793f6c2ae97357307bbc20b8",
-      "downloads": 53
+      "releaseSha256": "178504a09b8b3631eba01f8fca2b1bb2cf3baa51df33a3c47b9bc2ca71706e72",
+      "downloads": 56
     }
   ]
 }
