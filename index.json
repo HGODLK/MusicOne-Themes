@@ -21,7 +21,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "25f5ffef076a24da2f58208118ec614567a3fa8047d648b9a41e5a40ddee377e",
-      "downloads": 34
+      "downloads": 39
     },
     {
       "id": "neiye.claude-opus-5.5",
@@ -43,7 +43,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "83dc820ba02204a457a3344d6d40f2ea72d899cb08c575e0b59d67a840dc9af4",
-      "downloads": 25
+      "downloads": 26
     },
     {
       "id": "apple.fluid.gpt-6.3-astra-improved",
@@ -65,7 +65,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7b02e34e3ad9e0749a518a75f216cc5576cbc9e1de49c3f3b0d007e093254b79",
-      "downloads": 44
+      "downloads": 45
     },
     {
       "id": "musicone.classic.lcd",
@@ -84,7 +84,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "504627b6c1dbf7a33c86b25b5488bd0e648e7d35d43b942b9b070656ca12624e",
-      "downloads": 32
+      "downloads": 33
     },
     {
       "id": "liusheng.mimo-v2.6-pro",
@@ -129,7 +129,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "feee195f294ed77515d70a7441a30df466ede752b7dc218c0f72a77164d71cbc",
-      "downloads": 24
+      "downloads": 25
     },
     {
       "id": "claude-opus-5-5-claude-duet.shuye",
@@ -151,7 +151,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "2bd98e69ed31958af8cb3bf9f0105fb81cdeb02fdd5b3621649fa860fd4a8d9f",
-      "downloads": 22
+      "downloads": 23
     },
     {
       "id": "liner-notes.gpt-6.2-sol.pressings",
@@ -173,7 +173,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "1095a9beeb84784d0c92d1dab6129fcd6b873643d0bf35279e281db749c978f2",
-      "downloads": 21
+      "downloads": 22
     },
     {
       "id": "yinjian.v3.gemini-4-neon",
@@ -239,7 +239,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "c84640aa061959d2109a34852499dc38c134ccf41cfe932da72de47f7e880541",
-      "downloads": 22
+      "downloads": 24
     },
     {
       "id": "glm-5.4.interlude",
@@ -261,7 +261,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7e6458931dbc78bf011580157086ad831c8c23a192ae3ce662dc690529a6e09a",
-      "downloads": 20
+      "downloads": 21
     },
     {
       "id": "hunyuan4.liner",
@@ -283,7 +283,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "89ca1d155d536557d79c67ce2c3b22835b1fdb47e5a1527034aac189a615bb52",
-      "downloads": 16
+      "downloads": 17
     },
     {
       "id": "doubao-2.2-turbo.adagio",
@@ -327,7 +327,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "42a09caf64e51e0d31af748e97c36b84101ebf6a574d5a51c18b681e6cb8a28d",
-      "downloads": 21
+      "downloads": 23
     },
     {
       "id": "grok-4.7.vinyl",
@@ -346,7 +346,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-26",
       "releaseSha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
-      "downloads": 49
+      "downloads": 51
     },
     {
       "id": "eclipse.claude-opus-5.6",
@@ -368,7 +368,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-28",
       "releaseSha256": "93cf4f0ccd116c1facd7023b5a2cb18b017cee719c60b3757ceae7be51f85df1",
-      "downloads": 52
+      "downloads": 57
     },
     {
       "id": "stars.claude-opus-5.6",
@@ -390,7 +390,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-28",
       "releaseSha256": "3b01b6599be6e66866dcbd56137a842cbe1441d4cd2db67d846fcddc96816395",
-      "downloads": 59
+      "downloads": 60
     }
   ]
 }
