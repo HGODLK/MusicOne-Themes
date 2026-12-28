@@ -362,8 +362,8 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
-      "size": 942282,
-      "sha256": "4251ef5c79c29df7cd9847fc823bd53c3debfad2e332c7c4c5f885cbcc89d182",
+      "size": 942417,
+      "sha256": "a1717dbbdcf78f122bfc394f9a880da6fef63d7c11956799526eaeb8733092e9",
       "url": "themes/eclipse.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-28",
@@ -384,8 +384,8 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
-      "size": 698209,
-      "sha256": "854ee7060e19ea9303e98740b9832fa0961b054f551fffbcb2b1c70b43e4eaaa",
+      "size": 698762,
+      "sha256": "3e7e37b89e7a20f03f52c177bf0266d3be9837ea5a5a732785964ceaf361440e",
       "url": "themes/stars.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-28",
