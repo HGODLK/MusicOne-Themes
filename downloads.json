@@ -99,6 +99,28 @@
    "grok-4.7.vinyl": 51,
    "eclipse.claude-opus-5.6": 57,
    "stars.claude-opus-5.6": 60
+  },
+  "2026-12-30": {
+   "apple.fluid.gpt-6.3-astra-improved": 52,
+   "claude-opus-5-5-claude-duet.shuye": 26,
+   "doubao-2.2-turbo.adagio": 21,
+   "eclipse.claude-opus-5.6": 67,
+   "foldline.deepseek-v4.1-flash-1214": 43,
+   "glm-5.4.interlude": 23,
+   "grok-4.7.vinyl": 57,
+   "grok-4.8.vinyl": 2,
+   "hunyuan4.liner": 20,
+   "liner-notes.gpt-6.2-sol.pressings": 24,
+   "liubai.kimi-k3.1-pro.v3": 26,
+   "liubai.minimax-m4.v3": 27,
+   "liusheng.mimo-v2.6-pro": 30,
+   "musicone.classic.lcd": 38,
+   "neiye.claude-opus-5.5": 29,
+   "qwen4max.darkroom-ii": 22,
+   "stars.claude-opus-5.6": 75,
+   "step5.inkisle.v3": 26,
+   "submit-test.hgodlk": 0,
+   "yinjian.v3.gemini-4-neon": 30
   }
  }
 }

@@ -15,13 +15,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 778847,
       "sha256": "25f5ffef076a24da2f58208118ec614567a3fa8047d648b9a41e5a40ddee377e",
       "url": "themes/foldline.deepseek-v4.1-flash-1214/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "25f5ffef076a24da2f58208118ec614567a3fa8047d648b9a41e5a40ddee377e",
-      "downloads": 43
+      "downloads": 43,
+      "weeklyDownloads": 43
     },
     {
       "id": "neiye.claude-opus-5.5",
@@ -37,13 +41,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 9902,
       "sha256": "83dc820ba02204a457a3344d6d40f2ea72d899cb08c575e0b59d67a840dc9af4",
       "url": "themes/neiye.claude-opus-5.5/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "83dc820ba02204a457a3344d6d40f2ea72d899cb08c575e0b59d67a840dc9af4",
-      "downloads": 29
+      "downloads": 29,
+      "weeklyDownloads": 29
     },
     {
       "id": "apple.fluid.gpt-6.3-astra-improved",
@@ -59,13 +67,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 54083,
       "sha256": "7b02e34e3ad9e0749a518a75f216cc5576cbc9e1de49c3f3b0d007e093254b79",
       "url": "themes/apple.fluid.gpt-6.3-astra-improved/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7b02e34e3ad9e0749a518a75f216cc5576cbc9e1de49c3f3b0d007e093254b79",
-      "downloads": 52
+      "downloads": 52,
+      "weeklyDownloads": 52
     },
     {
       "id": "musicone.classic.lcd",
@@ -78,13 +90,17 @@
       "forms": [
         "phonePortrait"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 12933,
       "sha256": "504627b6c1dbf7a33c86b25b5488bd0e648e7d35d43b942b9b070656ca12624e",
       "url": "themes/musicone.classic.lcd/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "504627b6c1dbf7a33c86b25b5488bd0e648e7d35d43b942b9b070656ca12624e",
-      "downloads": 38
+      "downloads": 38,
+      "weeklyDownloads": 38
     },
     {
       "id": "liusheng.mimo-v2.6-pro",
@@ -100,13 +116,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 163410,
       "sha256": "8078f1bf2716588a880d3ffcb68f74b8a8db401f680b9197703a0be50e1cb517",
       "url": "themes/liusheng.mimo-v2.6-pro/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "8078f1bf2716588a880d3ffcb68f74b8a8db401f680b9197703a0be50e1cb517",
-      "downloads": 30
+      "downloads": 30,
+      "weeklyDownloads": 30
     },
     {
       "id": "liubai.minimax-m4.v3",
@@ -123,13 +143,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 11244,
       "sha256": "feee195f294ed77515d70a7441a30df466ede752b7dc218c0f72a77164d71cbc",
       "url": "themes/liubai.minimax-m4.v3/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "feee195f294ed77515d70a7441a30df466ede752b7dc218c0f72a77164d71cbc",
-      "downloads": 27
+      "downloads": 27,
+      "weeklyDownloads": 27
     },
     {
       "id": "claude-opus-5-5-claude-duet.shuye",
@@ -145,13 +169,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 248062,
       "sha256": "2bd98e69ed31958af8cb3bf9f0105fb81cdeb02fdd5b3621649fa860fd4a8d9f",
       "url": "themes/claude-opus-5-5-claude-duet.shuye/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "2bd98e69ed31958af8cb3bf9f0105fb81cdeb02fdd5b3621649fa860fd4a8d9f",
-      "downloads": 26
+      "downloads": 26,
+      "weeklyDownloads": 26
     },
     {
       "id": "liner-notes.gpt-6.2-sol.pressings",
@@ -167,13 +195,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 131097,
       "sha256": "1095a9beeb84784d0c92d1dab6129fcd6b873643d0bf35279e281db749c978f2",
       "url": "themes/liner-notes.gpt-6.2-sol.pressings/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "1095a9beeb84784d0c92d1dab6129fcd6b873643d0bf35279e281db749c978f2",
-      "downloads": 24
+      "downloads": 24,
+      "weeklyDownloads": 24
     },
     {
       "id": "yinjian.v3.gemini-4-neon",
@@ -189,13 +221,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 570094,
       "sha256": "2e68de249e1366cad9300a14d32b9e7a24baaca8ba53803c54b776c3de11767e",
       "url": "themes/yinjian.v3.gemini-4-neon/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "2e68de249e1366cad9300a14d32b9e7a24baaca8ba53803c54b776c3de11767e",
-      "downloads": 30
+      "downloads": 30,
+      "weeklyDownloads": 30
     },
     {
       "id": "qwen4max.darkroom-ii",
@@ -211,13 +247,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 722133,
       "sha256": "4ed217f3540c8f336f62daf9b7115f43688c4682f5eb8939da9693d342171f7e",
       "url": "themes/qwen4max.darkroom-ii/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "4ed217f3540c8f336f62daf9b7115f43688c4682f5eb8939da9693d342171f7e",
-      "downloads": 22
+      "downloads": 22,
+      "weeklyDownloads": 22
     },
     {
       "id": "liubai.kimi-k3.1-pro.v3",
@@ -233,13 +273,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 6465,
       "sha256": "c84640aa061959d2109a34852499dc38c134ccf41cfe932da72de47f7e880541",
       "url": "themes/liubai.kimi-k3.1-pro.v3/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "c84640aa061959d2109a34852499dc38c134ccf41cfe932da72de47f7e880541",
-      "downloads": 26
+      "downloads": 26,
+      "weeklyDownloads": 26
     },
     {
       "id": "glm-5.4.interlude",
@@ -255,13 +299,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 5718,
       "sha256": "7e6458931dbc78bf011580157086ad831c8c23a192ae3ce662dc690529a6e09a",
       "url": "themes/glm-5.4.interlude/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7e6458931dbc78bf011580157086ad831c8c23a192ae3ce662dc690529a6e09a",
-      "downloads": 23
+      "downloads": 23,
+      "weeklyDownloads": 23
     },
     {
       "id": "hunyuan4.liner",
@@ -277,13 +325,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 36865,
       "sha256": "89ca1d155d536557d79c67ce2c3b22835b1fdb47e5a1527034aac189a615bb52",
       "url": "themes/hunyuan4.liner/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "89ca1d155d536557d79c67ce2c3b22835b1fdb47e5a1527034aac189a615bb52",
-      "downloads": 20
+      "downloads": 20,
+      "weeklyDownloads": 20
     },
     {
       "id": "doubao-2.2-turbo.adagio",
@@ -299,13 +351,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 4823,
       "sha256": "2a439c7333c7d2d38cf1c7f3d727a5abe5788c8d6f265aac9df57adce4702ebf",
       "url": "themes/doubao-2.2-turbo.adagio/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "2a439c7333c7d2d38cf1c7f3d727a5abe5788c8d6f265aac9df57adce4702ebf",
-      "downloads": 21
+      "downloads": 21,
+      "weeklyDownloads": 21
     },
     {
       "id": "step5.inkisle.v3",
@@ -321,13 +377,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 6431,
       "sha256": "42a09caf64e51e0d31af748e97c36b84101ebf6a574d5a51c18b681e6cb8a28d",
       "url": "themes/step5.inkisle.v3/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "42a09caf64e51e0d31af748e97c36b84101ebf6a574d5a51c18b681e6cb8a28d",
-      "downloads": 26
+      "downloads": 26,
+      "weeklyDownloads": 26
     },
     {
       "id": "grok-4.7.vinyl",
@@ -340,13 +400,17 @@
       "forms": [
         "phonePortrait"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 2361,
       "sha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
       "url": "themes/grok-4.7.vinyl/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-26",
       "releaseSha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
-      "downloads": 57
+      "downloads": 57,
+      "weeklyDownloads": 57
     },
     {
       "id": "eclipse.claude-opus-5.6",
@@ -362,13 +426,17 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 943675,
       "sha256": "be1a590a7e1a296e8a492fe819ea3ef0ea8065dd64bc892279b52dcc35aa115a",
       "url": "themes/eclipse.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-29",
       "releaseSha256": "be1a590a7e1a296e8a492fe819ea3ef0ea8065dd64bc892279b52dcc35aa115a",
-      "downloads": 66
+      "downloads": 67,
+      "weeklyDownloads": 67
     },
     {
       "id": "stars.claude-opus-5.6",
@@ -384,13 +452,40 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
+      "pages": [
+        "player"
+      ],
       "size": 701881,
       "sha256": "206a101602b35605440def30c799b53f7474fce0a11205a0ca38c1e20e4b81b9",
       "url": "themes/stars.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-29",
       "releaseSha256": "206a101602b35605440def30c799b53f7474fce0a11205a0ca38c1e20e4b81b9",
-      "downloads": 74
+      "downloads": 75,
+      "weeklyDownloads": 75
+    },
+    {
+      "id": "submit-test.hgodlk",
+      "type": "player",
+      "name": "投稿测试示例",
+      "author": "HGODLK",
+      "github": "HGODLK",
+      "description": "用来测试投稿流程的简单播放器。",
+      "version": "1",
+      "forms": [
+        "phonePortrait"
+      ],
+      "pages": [
+        "player"
+      ],
+      "size": 12835,
+      "sha256": "af40f653f1ce9370c8475bdc6519724088a2474bea96bd2ea872105b2d8e682b",
+      "url": "themes/submit-test.hgodlk/package.mscs",
+      "minAppVersion": "0.4.3",
+      "updatedAt": "2026-12-30",
+      "releaseSha256": "af40f653f1ce9370c8475bdc6519724088a2474bea96bd2ea872105b2d8e682b",
+      "downloads": 0,
+      "weeklyDownloads": 0
     }
   ]
 }
