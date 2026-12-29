@@ -65,7 +65,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7b02e34e3ad9e0749a518a75f216cc5576cbc9e1de49c3f3b0d007e093254b79",
-      "downloads": 51
+      "downloads": 52
     },
     {
       "id": "musicone.classic.lcd",
@@ -346,7 +346,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-26",
       "releaseSha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
-      "downloads": 56
+      "downloads": 57
     },
     {
       "id": "eclipse.claude-opus-5.6",
@@ -368,7 +368,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-29",
       "releaseSha256": "be1a590a7e1a296e8a492fe819ea3ef0ea8065dd64bc892279b52dcc35aa115a",
-      "downloads": 64
+      "downloads": 66
     },
     {
       "id": "stars.claude-opus-5.6",
@@ -390,7 +390,7 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-29",
       "releaseSha256": "206a101602b35605440def30c799b53f7474fce0a11205a0ca38c1e20e4b81b9",
-      "downloads": 70
+      "downloads": 74
     }
   ]
 }
