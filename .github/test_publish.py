@@ -116,6 +116,27 @@ class PublishTest(unittest.TestCase):
         Path("themes/b").rmdir()
         self.assertEqual(["a", "0new"], list(self.run_update()))
 
+    def test_weekly_downloads(self):
+        def counts(a, b):
+            for key, value in (("a", a), ("b", b)):
+                self.gh.assets[f"{key}--{self.old[key]}.mscs"]["download_count"] = value
+        day = publish.beijing_today()
+        def ago(n):
+            return (day - publish.timedelta(days=n)).isoformat()
+        Path("downloads.json").write_text(json.dumps({"days": {ago(9): {"a": 1}, ago(7): {"a": 5}, ago(3): {"a": 8, "b": 2}}}))
+        counts(20, 6)
+        themes = self.run_update()
+        # 第 6 天前没有记录时取更早的最近一天；那天还没有的主题从 0 算。
+        self.assertEqual((15, 6), (themes["a"]["weeklyDownloads"], themes["b"]["weeklyDownloads"]))
+        days = json.loads(Path("downloads.json").read_text(encoding="utf8"))["days"]
+        self.assertEqual([ago(7), ago(3), ago(0)], list(days))
+        counts(25, 6)
+        self.assertEqual(20, self.run_update()["a"]["weeklyDownloads"])
+        self.assertEqual(days, json.loads(Path("downloads.json").read_text(encoding="utf8"))["days"])   # 同一天只记第一次
+        Path("downloads.json").write_text("{", encoding="utf8")
+        self.assertEqual(0, self.run_update()["a"]["weeklyDownloads"])
+        self.assertIn("从今天重新积累", self.log)
+
     def test_broken_themes_are_isolated(self):
         bad = {
             "zip": b"PK\3\4broken", "id": package("other"), "format": package("format", format="x"),

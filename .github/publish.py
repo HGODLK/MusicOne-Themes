@@ -21,13 +21,14 @@ import time
 import zipfile
 
 INDEX, THEMES, TAG = Path("index.json"), Path("themes"), "themes"
+HISTORY = Path("downloads.json")   # 每天第一次统计时的累计下载量，用来算近 7 天
 ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
 MB = 1024 * 1024
 MAX_PACKAGE, MAX_TOTAL, MAX_ENTRIES, MAX_ASSET = 20 * MB, 64 * MB, 512, 4 * MB
 MAX_MANIFEST, MAX_LAYOUT, MAX_META = MB, 256 * 1024, 256 * 1024
 MAX_ENTRY, MAX_INDEX = 8 * 1024, MB   # 客户端最多下载 1 MB 索引，单个主题不能用超长文字撑爆它
 FORMS = ("phonePortrait", "phoneLandscape", "phoneLandscapeReverse", "tabletPortrait", "tabletLandscape")
-ONLINE = ("releaseSha256", "downloads")
+ONLINE = ("releaseSha256", "downloads", "weeklyDownloads")
 SAFE_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,63}")
 LOGIN = re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?")
 VERSION = re.compile(r"[0-9]{1,4}(?:\.[0-9]{1,4}){2}")
@@ -176,6 +177,10 @@ def read_theme(key):
 
 # ---- 生成索引 ----
 
+def beijing_today():
+    return datetime.now(timezone(timedelta(hours=8))).date()
+
+
 def generate(index):
     """返回 (条目列表, 坏目录数)。原有主题保持顺序，新主题排在末尾，目录已删除的不再出现。
 
@@ -183,7 +188,7 @@ def generate(index):
     """
     old = {theme["id"]: theme for theme in index["themes"]}
     found = sorted(path.name for path in THEMES.iterdir() if path.is_dir())
-    today = datetime.now(timezone(timedelta(hours=8))).date().isoformat()
+    today = beijing_today().isoformat()
     themes, taken, broken = [], set(), 0
     for key in [*(k for k in old if k in found), *(k for k in found if k not in old)]:
         before = old.get(key, {})
@@ -258,6 +263,26 @@ def upload(themes, current):
                 warn(theme["id"], "附件上传失败，下一轮重试")
 
 
+def weekly_baseline(totals):
+    """记下今天第一次统计的累计量，返回 7 天窗口（含今天）开始时的累计量。
+
+    历史不足 7 天就从最早的一天算起；文件丢失或损坏时从今天重新积累，只会少算，不会把累计当成本周。
+    """
+    today = beijing_today()
+    try:
+        days = {day: dict(counts) for day, counts in json.loads(HISTORY.read_text(encoding="utf8"))["days"].items()
+                if datetime.strptime(day, "%Y-%m-%d")}
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        warn(HISTORY.name, "读不出下载历史，从今天重新积累")
+        days = {}
+    days.setdefault(today.isoformat(), totals)
+    start = (today - timedelta(days=6)).isoformat()
+    base = max((day for day in days if day <= start), default=min(days))
+    days = {day: days[day] for day in sorted(days) if day >= base}
+    HISTORY.write_text(json.dumps({"days": days}, ensure_ascii=False, indent=1) + "\n", encoding="utf8", newline="\n")
+    return days[base]
+
+
 def update():
     """生成索引、发布附件并统计下载量，写回 index.json。"""
     index = load_index()
@@ -282,6 +307,7 @@ def update():
         key, _, suffix = name.rpartition("--")
         if asset["state"] == "uploaded" and re.fullmatch(r"[0-9a-f]{64}\.mscs", suffix):
             totals[key] = totals.get(key, 0) + asset["download_count"]
+    baseline = weekly_baseline(totals)
     published = []
     for theme in themes:
         key, asset = theme["id"], current.get(asset_name(theme), {})
@@ -297,10 +323,12 @@ def update():
         theme.pop("releaseSha256", None)
         downloads = totals.get(key, theme.pop("downloads", None))
         theme.pop("downloads", None)
+        theme.pop("weeklyDownloads", None)
         if verified:
             theme["releaseSha256"] = theme["sha256"]
         if downloads is not None:
             theme["downloads"] = downloads
+            theme["weeklyDownloads"] = max(0, downloads - baseline.get(key, 0))
         published.append(theme)
     text = json.dumps({**index, "themes": published}, ensure_ascii=False, indent=2) + "\n"
     if len(text.encode("utf8")) > MAX_INDEX:
@@ -325,12 +353,13 @@ def push():
         git("fetch", "--depth=1", "origin", "main")
         git("reset", "--hard", "FETCH_HEAD")
         update()
-        if git("diff", "--quiet", "--", str(INDEX), check=False) == 0:
+        if git("diff", "--quiet", "--", str(INDEX), str(HISTORY), check=False) == 0:
             print("索引没有变化")
             return
+        git("add", "--", str(INDEX), str(HISTORY))
         git("-c", "user.name=github-actions[bot]",
             "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
-            "commit", "-m", "同步主题索引与累计下载量", "--", str(INDEX))
+            "commit", "-m", "同步主题索引与下载量", "--", str(INDEX), str(HISTORY))
         if git("push", "origin", "HEAD:refs/heads/main", check=False) == 0:
             return
     raise SystemExit(f"连续 {ATTEMPTS} 次推送失败")

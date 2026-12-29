@@ -7,6 +7,7 @@ MusicOne 播放页与主页主题包（`.mscs`）公开仓库。
 ```text
 MusicOne-Themes/
 ├─ index.json              # 主题市场总索引，由 Actions 生成，不要手改
+├─ downloads.json          # 近几天的累计下载量，由 Actions 生成，不要手改
 └─ themes/
    └─ <主题 id>/           # 和包内清单的 id 一致
       ├─ package.mscs      # 主题包，单文件上限 20 MB
@@ -70,6 +71,7 @@ MusicOne-Themes/
 | `updatedAt` | 包内容最近一次变化的日期 |
 | `releaseSha256` | 与包哈希相同时，可下载 themes 发布页中的 `<id>--<sha256>.mscs` |
 | `downloads` | 同一 ID 各版附件的累计下载次数，缺失表示尚未统计 |
+| `weeklyDownloads` | 近 7 天（北京时间，含今天）的下载次数，由 `downloads.json` 里每天的累计量算出 |
 
 合入 main 后自动发布并每小时刷新统计。保留旧附件以延续计数。试用和更新也会下载，代理缓存命中与原仓库直链不计入附件下载量。
 
