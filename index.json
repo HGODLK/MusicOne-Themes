@@ -362,11 +362,11 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
-      "size": 943558,
-      "sha256": "93cf4f0ccd116c1facd7023b5a2cb18b017cee719c60b3757ceae7be51f85df1",
+      "size": 943675,
+      "sha256": "be1a590a7e1a296e8a492fe819ea3ef0ea8065dd64bc892279b52dcc35aa115a",
       "url": "themes/eclipse.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "releaseSha256": "93cf4f0ccd116c1facd7023b5a2cb18b017cee719c60b3757ceae7be51f85df1",
       "downloads": 59
     },
@@ -384,11 +384,11 @@
         "tabletPortrait",
         "tabletLandscape"
       ],
-      "size": 701763,
-      "sha256": "3b01b6599be6e66866dcbd56137a842cbe1441d4cd2db67d846fcddc96816395",
+      "size": 701881,
+      "sha256": "206a101602b35605440def30c799b53f7474fce0a11205a0ca38c1e20e4b81b9",
       "url": "themes/stars.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
-      "updatedAt": "2026-12-28",
+      "updatedAt": "2026-12-29",
       "releaseSha256": "3b01b6599be6e66866dcbd56137a842cbe1441d4cd2db67d846fcddc96816395",
       "downloads": 63
     }
