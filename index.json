@@ -429,11 +429,11 @@
       "pages": [
         "player"
       ],
-      "size": 943675,
-      "sha256": "be1a590a7e1a296e8a492fe819ea3ef0ea8065dd64bc892279b52dcc35aa115a",
+      "size": 944110,
+      "sha256": "ee47bc6de8a0e06ddd18f8c3d9eb9a69392bd395042799f80ac77830cd2be4f3",
       "url": "themes/eclipse.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
-      "updatedAt": "2026-12-29",
+      "updatedAt": "2026-12-30",
       "releaseSha256": "be1a590a7e1a296e8a492fe819ea3ef0ea8065dd64bc892279b52dcc35aa115a",
       "downloads": 69,
       "weeklyDownloads": 69
