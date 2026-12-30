@@ -178,8 +178,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "2bd98e69ed31958af8cb3bf9f0105fb81cdeb02fdd5b3621649fa860fd4a8d9f",
-      "downloads": 26,
-      "weeklyDownloads": 26
+      "downloads": 27,
+      "weeklyDownloads": 27
     },
     {
       "id": "liner-notes.gpt-6.2-sol.pressings",
@@ -360,8 +360,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "2a439c7333c7d2d38cf1c7f3d727a5abe5788c8d6f265aac9df57adce4702ebf",
-      "downloads": 21,
-      "weeklyDownloads": 21
+      "downloads": 22,
+      "weeklyDownloads": 22
     },
     {
       "id": "step5.inkisle.v3",
@@ -435,8 +435,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-30",
       "releaseSha256": "1abf224e37865cf8db1be8ecb22c40809f27134c7b48d091a2333ea4e851d3d7",
-      "downloads": 72,
-      "weeklyDownloads": 72
+      "downloads": 75,
+      "weeklyDownloads": 75
     },
     {
       "id": "stars.claude-opus-5.6",
@@ -461,8 +461,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-29",
       "releaseSha256": "206a101602b35605440def30c799b53f7474fce0a11205a0ca38c1e20e4b81b9",
-      "downloads": 78,
-      "weeklyDownloads": 78
+      "downloads": 80,
+      "weeklyDownloads": 80
     },
     {
       "id": "submit-test.hgodlk",
@@ -484,8 +484,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-30",
       "releaseSha256": "af40f653f1ce9370c8475bdc6519724088a2474bea96bd2ea872105b2d8e682b",
-      "downloads": 2,
-      "weeklyDownloads": 2
+      "downloads": 4,
+      "weeklyDownloads": 4
     }
   ]
 }
