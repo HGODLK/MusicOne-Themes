@@ -434,7 +434,7 @@
       "url": "themes/eclipse.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-30",
-      "releaseSha256": "ee47bc6de8a0e06ddd18f8c3d9eb9a69392bd395042799f80ac77830cd2be4f3",
+      "releaseSha256": "f4ed2f20a8980de0022b2a01f301b5cf800d7cb634a020a0b2445be1714f8324",
       "downloads": 70,
       "weeklyDownloads": 70
     },
@@ -484,8 +484,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-30",
       "releaseSha256": "af40f653f1ce9370c8475bdc6519724088a2474bea96bd2ea872105b2d8e682b",
-      "downloads": 1,
-      "weeklyDownloads": 1
+      "downloads": 2,
+      "weeklyDownloads": 2
     }
   ]
 }
