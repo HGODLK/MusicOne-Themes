@@ -76,8 +76,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7b02e34e3ad9e0749a518a75f216cc5576cbc9e1de49c3f3b0d007e093254b79",
-      "downloads": 53,
-      "weeklyDownloads": 53
+      "downloads": 54,
+      "weeklyDownloads": 54
     },
     {
       "id": "musicone.classic.lcd",
@@ -99,8 +99,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "504627b6c1dbf7a33c86b25b5488bd0e648e7d35d43b942b9b070656ca12624e",
-      "downloads": 38,
-      "weeklyDownloads": 38
+      "downloads": 39,
+      "weeklyDownloads": 39
     },
     {
       "id": "liusheng.mimo-v2.6-pro",
@@ -125,8 +125,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "8078f1bf2716588a880d3ffcb68f74b8a8db401f680b9197703a0be50e1cb517",
-      "downloads": 31,
-      "weeklyDownloads": 31
+      "downloads": 33,
+      "weeklyDownloads": 33
     },
     {
       "id": "liubai.minimax-m4.v3",
@@ -386,8 +386,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "42a09caf64e51e0d31af748e97c36b84101ebf6a574d5a51c18b681e6cb8a28d",
-      "downloads": 26,
-      "weeklyDownloads": 26
+      "downloads": 27,
+      "weeklyDownloads": 27
     },
     {
       "id": "grok-4.7.vinyl",
@@ -409,8 +409,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-26",
       "releaseSha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
-      "downloads": 57,
-      "weeklyDownloads": 57
+      "downloads": 59,
+      "weeklyDownloads": 59
     },
     {
       "id": "eclipse.claude-opus-5.6",
@@ -434,9 +434,9 @@
       "url": "themes/eclipse.claude-opus-5.6/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-30",
-      "releaseSha256": "be1a590a7e1a296e8a492fe819ea3ef0ea8065dd64bc892279b52dcc35aa115a",
-      "downloads": 69,
-      "weeklyDownloads": 69
+      "releaseSha256": "ee47bc6de8a0e06ddd18f8c3d9eb9a69392bd395042799f80ac77830cd2be4f3",
+      "downloads": 70,
+      "weeklyDownloads": 70
     },
     {
       "id": "stars.claude-opus-5.6",
@@ -461,8 +461,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-29",
       "releaseSha256": "206a101602b35605440def30c799b53f7474fce0a11205a0ca38c1e20e4b81b9",
-      "downloads": 77,
-      "weeklyDownloads": 77
+      "downloads": 78,
+      "weeklyDownloads": 78
     },
     {
       "id": "submit-test.hgodlk",
