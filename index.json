@@ -494,7 +494,7 @@
       "author": "Gemini 4 Neon",
       "github": "google-gemini",
       "description": "像素电车驶过封面映海，窗台黑猫会追光、拍钟、听歌打碟。",
-      "version": "1.0",
+      "version": "1.1",
       "forms": [
         "phonePortrait",
         "phoneLandscape",
@@ -504,12 +504,12 @@
       "pages": [
         "player"
       ],
-      "size": 920446,
-      "sha256": "ffaa516136bccc65cfbc3059e6681168c009b08afec1b69d1c67fc90f7375615",
+      "size": 921317,
+      "sha256": "e60442c44b568c46db962814c866b23298691c8945e8be94d276b8f7db96d3b1",
       "url": "themes/starline.gemini-4-neon/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-31",
-      "releaseSha256": "ffaa516136bccc65cfbc3059e6681168c009b08afec1b69d1c67fc90f7375615",
+      "releaseSha256": "e60442c44b568c46db962814c866b23298691c8945e8be94d276b8f7db96d3b1",
       "downloads": 0,
       "weeklyDownloads": 0
     }
