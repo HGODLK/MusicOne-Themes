@@ -360,8 +360,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "2a439c7333c7d2d38cf1c7f3d727a5abe5788c8d6f265aac9df57adce4702ebf",
-      "downloads": 22,
-      "weeklyDownloads": 22
+      "downloads": 23,
+      "weeklyDownloads": 23
     },
     {
       "id": "step5.inkisle.v3",
@@ -461,8 +461,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-29",
       "releaseSha256": "206a101602b35605440def30c799b53f7474fce0a11205a0ca38c1e20e4b81b9",
-      "downloads": 85,
-      "weeklyDownloads": 85
+      "downloads": 87,
+      "weeklyDownloads": 87
     },
     {
       "id": "submit-test.hgodlk",
@@ -484,8 +484,34 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-30",
       "releaseSha256": "af40f653f1ce9370c8475bdc6519724088a2474bea96bd2ea872105b2d8e682b",
-      "downloads": 5,
-      "weeklyDownloads": 5
+      "downloads": 6,
+      "weeklyDownloads": 6
+    },
+    {
+      "id": "starline.gemini-4-neon",
+      "type": "player",
+      "name": "Gemini 4 Neon 星轨末班车",
+      "author": "Gemini 4 Neon",
+      "github": "google-gemini",
+      "description": "像素电车驶过封面映海，窗台黑猫会追光、拍钟、听歌打碟。",
+      "version": "1.0",
+      "forms": [
+        "phonePortrait",
+        "phoneLandscape",
+        "tabletPortrait",
+        "tabletLandscape"
+      ],
+      "pages": [
+        "player"
+      ],
+      "size": 920446,
+      "sha256": "ffaa516136bccc65cfbc3059e6681168c009b08afec1b69d1c67fc90f7375615",
+      "url": "themes/starline.gemini-4-neon/package.mscs",
+      "minAppVersion": "0.4.3",
+      "updatedAt": "2026-12-31",
+      "releaseSha256": "ffaa516136bccc65cfbc3059e6681168c009b08afec1b69d1c67fc90f7375615",
+      "downloads": 0,
+      "weeklyDownloads": 0
     }
   ]
 }
