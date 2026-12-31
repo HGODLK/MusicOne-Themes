@@ -24,8 +24,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "25f5ffef076a24da2f58208118ec614567a3fa8047d648b9a41e5a40ddee377e",
-      "downloads": 46,
-      "weeklyDownloads": 46
+      "downloads": 50,
+      "weeklyDownloads": 50
     },
     {
       "id": "neiye.claude-opus-5.5",
@@ -50,8 +50,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "83dc820ba02204a457a3344d6d40f2ea72d899cb08c575e0b59d67a840dc9af4",
-      "downloads": 29,
-      "weeklyDownloads": 29
+      "downloads": 30,
+      "weeklyDownloads": 30
     },
     {
       "id": "apple.fluid.gpt-6.3-astra-improved",
@@ -76,8 +76,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7b02e34e3ad9e0749a518a75f216cc5576cbc9e1de49c3f3b0d007e093254b79",
-      "downloads": 55,
-      "weeklyDownloads": 55
+      "downloads": 59,
+      "weeklyDownloads": 59
     },
     {
       "id": "musicone.classic.lcd",
@@ -99,8 +99,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "504627b6c1dbf7a33c86b25b5488bd0e648e7d35d43b942b9b070656ca12624e",
-      "downloads": 40,
-      "weeklyDownloads": 40
+      "downloads": 42,
+      "weeklyDownloads": 42
     },
     {
       "id": "liusheng.mimo-v2.6-pro",
@@ -125,8 +125,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "8078f1bf2716588a880d3ffcb68f74b8a8db401f680b9197703a0be50e1cb517",
-      "downloads": 34,
-      "weeklyDownloads": 34
+      "downloads": 35,
+      "weeklyDownloads": 35
     },
     {
       "id": "liubai.minimax-m4.v3",
@@ -152,8 +152,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "feee195f294ed77515d70a7441a30df466ede752b7dc218c0f72a77164d71cbc",
-      "downloads": 28,
-      "weeklyDownloads": 28
+      "downloads": 29,
+      "weeklyDownloads": 29
     },
     {
       "id": "claude-opus-5-5-claude-duet.shuye",
@@ -178,8 +178,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "2bd98e69ed31958af8cb3bf9f0105fb81cdeb02fdd5b3621649fa860fd4a8d9f",
-      "downloads": 27,
-      "weeklyDownloads": 27
+      "downloads": 29,
+      "weeklyDownloads": 29
     },
     {
       "id": "liner-notes.gpt-6.2-sol.pressings",
@@ -204,8 +204,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "1095a9beeb84784d0c92d1dab6129fcd6b873643d0bf35279e281db749c978f2",
-      "downloads": 26,
-      "weeklyDownloads": 26
+      "downloads": 27,
+      "weeklyDownloads": 27
     },
     {
       "id": "yinjian.v3.gemini-4-neon",
@@ -230,8 +230,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "2e68de249e1366cad9300a14d32b9e7a24baaca8ba53803c54b776c3de11767e",
-      "downloads": 31,
-      "weeklyDownloads": 31
+      "downloads": 33,
+      "weeklyDownloads": 33
     },
     {
       "id": "qwen4max.darkroom-ii",
@@ -256,8 +256,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "4ed217f3540c8f336f62daf9b7115f43688c4682f5eb8939da9693d342171f7e",
-      "downloads": 23,
-      "weeklyDownloads": 23
+      "downloads": 24,
+      "weeklyDownloads": 24
     },
     {
       "id": "liubai.kimi-k3.1-pro.v3",
@@ -308,8 +308,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7e6458931dbc78bf011580157086ad831c8c23a192ae3ce662dc690529a6e09a",
-      "downloads": 24,
-      "weeklyDownloads": 24
+      "downloads": 25,
+      "weeklyDownloads": 25
     },
     {
       "id": "hunyuan4.liner",
@@ -360,8 +360,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "2a439c7333c7d2d38cf1c7f3d727a5abe5788c8d6f265aac9df57adce4702ebf",
-      "downloads": 23,
-      "weeklyDownloads": 23
+      "downloads": 25,
+      "weeklyDownloads": 25
     },
     {
       "id": "step5.inkisle.v3",
@@ -386,8 +386,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "42a09caf64e51e0d31af748e97c36b84101ebf6a574d5a51c18b681e6cb8a28d",
-      "downloads": 28,
-      "weeklyDownloads": 28
+      "downloads": 29,
+      "weeklyDownloads": 29
     },
     {
       "id": "grok-4.7.vinyl",
@@ -409,8 +409,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-26",
       "releaseSha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
-      "downloads": 61,
-      "weeklyDownloads": 61
+      "downloads": 63,
+      "weeklyDownloads": 63
     },
     {
       "id": "eclipse.claude-opus-5.6",
@@ -435,8 +435,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-30",
       "releaseSha256": "1abf224e37865cf8db1be8ecb22c40809f27134c7b48d091a2333ea4e851d3d7",
-      "downloads": 80,
-      "weeklyDownloads": 80
+      "downloads": 83,
+      "weeklyDownloads": 83
     },
     {
       "id": "stars.claude-opus-5.6",
@@ -461,8 +461,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-29",
       "releaseSha256": "206a101602b35605440def30c799b53f7474fce0a11205a0ca38c1e20e4b81b9",
-      "downloads": 87,
-      "weeklyDownloads": 87
+      "downloads": 89,
+      "weeklyDownloads": 89
     },
     {
       "id": "submit-test.hgodlk",
@@ -484,8 +484,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-30",
       "releaseSha256": "af40f653f1ce9370c8475bdc6519724088a2474bea96bd2ea872105b2d8e682b",
-      "downloads": 6,
-      "weeklyDownloads": 6
+      "downloads": 7,
+      "weeklyDownloads": 7
     },
     {
       "id": "starline.gemini-4-neon",
@@ -510,8 +510,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-31",
       "releaseSha256": "e60442c44b568c46db962814c866b23298691c8945e8be94d276b8f7db96d3b1",
-      "downloads": 0,
-      "weeklyDownloads": 0
+      "downloads": 7,
+      "weeklyDownloads": 7
     }
   ]
 }
