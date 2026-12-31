@@ -1,25 +1,5 @@
 {
  "days": {
-  "2026-12-25": {
-   "foldline.deepseek-v4.1-flash-1214": 0,
-   "neiye.claude-opus-5.5": 0,
-   "apple.fluid.gpt-6.3-astra-improved": 0,
-   "musicone.classic.lcd": 0,
-   "liusheng.mimo-v2.6-pro": 0,
-   "liubai.minimax-m4.v3": 0,
-   "claude-opus-5-5-claude-duet.shuye": 0,
-   "liner-notes.gpt-6.2-sol.pressings": 0,
-   "yinjian.v3.gemini-4-neon": 0,
-   "qwen4max.darkroom-ii": 0,
-   "liubai.kimi-k3.1-pro.v3": 0,
-   "glm-5.4.interlude": 0,
-   "hunyuan4.liner": 0,
-   "doubao-2.2-turbo.adagio": 0,
-   "step5.inkisle.v3": 0,
-   "grok-4.8.vinyl": 0,
-   "eclipse.claude-opus-5.6": 0,
-   "stars.claude-opus-5.6": 0
-  },
   "2026-12-26": {
    "foldline.deepseek-v4.1-flash-1214": 1,
    "neiye.claude-opus-5.5": 1,
@@ -143,6 +123,29 @@
    "step5.inkisle.v3": 27,
    "submit-test.hgodlk": 4,
    "yinjian.v3.gemini-4-neon": 30
+  },
+  "2027-01-01": {
+   "apple.fluid.gpt-6.3-astra-improved": 60,
+   "claude-opus-5-5-claude-duet.shuye": 29,
+   "doubao-2.2-turbo.adagio": 25,
+   "eclipse.claude-opus-5.6": 84,
+   "foldline.deepseek-v4.1-flash-1214": 51,
+   "glm-5.4.interlude": 25,
+   "grok-4.7.vinyl": 64,
+   "grok-4.8.vinyl": 2,
+   "hunyuan4.liner": 21,
+   "liner-notes.gpt-6.2-sol.pressings": 27,
+   "liubai.kimi-k3.1-pro.v3": 27,
+   "liubai.minimax-m4.v3": 29,
+   "liusheng.mimo-v2.6-pro": 36,
+   "musicone.classic.lcd": 43,
+   "neiye.claude-opus-5.5": 30,
+   "qwen4max.darkroom-ii": 25,
+   "starline.gemini-4-neon": 10,
+   "stars.claude-opus-5.6": 91,
+   "step5.inkisle.v3": 29,
+   "submit-test.hgodlk": 7,
+   "yinjian.v3.gemini-4-neon": 33
   }
  }
 }
