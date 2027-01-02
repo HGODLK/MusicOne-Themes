@@ -186,6 +186,10 @@ def generate(index):
 
     坏目录原来就在索引里时先保留原条目，能否继续发布由 update 按附件决定。
     """
+    ids = load_json(read_file(Path("secondary.json"), MAX_META), "secondary.json").get("ids")
+    need(isinstance(ids, list) and all(isinstance(key, str) and SAFE_ID.fullmatch(key) for key in ids),
+         "secondary.json 的 ids 必须是主题 id 数组")
+    secondary = set(ids)
     old = {theme["id"]: theme for theme in index["themes"]}
     found = sorted(path.name for path in THEMES.iterdir() if path.is_dir())
     today = beijing_today().isoformat()
@@ -206,6 +210,10 @@ def generate(index):
             same = before.get("sha256") == entry["sha256"]
             entry["updatedAt"] = before.get("updatedAt", today) if same else today
             entry.update({name: before[name] for name in ONLINE if name in before})
+        # 回退到旧条目时也以当前名单为准。
+        entry.pop("secondary", None)
+        if key in secondary:
+            entry["secondary"] = True
         taken.add(key.lower())
         themes.append(entry)
     return themes, broken

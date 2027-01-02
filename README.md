@@ -59,6 +59,7 @@ MusicOne-Themes/
 | 字段 | 说明 |
 | --- | --- |
 | `schemaVersion` | 索引格式版本 |
+| `secondary` | 可选。维护者将主题 id 加入仓库根目录 `secondary.json` 的 `ids` 数组后，索引生成器写入 `true`，新版客户端仅在「全部主题」末尾的「更多主题」中展示该作品。移出数组即可恢复。 |
 | `id` | 与包内清单 `id` 一致，用于判断是否已安装 |
 | `type` | `player`（播放页），预留 `home` |
 | `name` / `author` / `description` / `version` | 展示信息 |

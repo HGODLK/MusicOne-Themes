@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [index.json, 'themes/**', '.github/publish.py', '.github/workflows/themes.yml']
+    paths: [index.json, secondary.json, 'themes/**', '.github/publish.py', '.github/workflows/themes.yml']
   schedule:
     - cron: '23 * * * *'
 permissions:

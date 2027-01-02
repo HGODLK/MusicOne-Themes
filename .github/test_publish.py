@@ -68,6 +68,7 @@ class PublishTest(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         self.addCleanup(os.chdir, os.getcwd())
         os.chdir(temp.name)
+        Path("secondary.json").write_text('{"ids":[]}', encoding="utf8")
         self.gh = FakeGh()
         for name, value in (("gh", self.gh), ("ACTIONS", True)):
             patch = mock.patch.object(publish, name, value)
@@ -92,6 +93,17 @@ class PublishTest(unittest.TestCase):
         index = json.loads(Path("index.json").read_text(encoding="utf8"))
         self.assertEqual(1, index["schemaVersion"])
         return {t["id"]: t for t in index["themes"]}
+
+    def test_secondary(self):
+        path = Path("secondary.json")
+        path.write_text('{"ids":["a"]}', encoding="utf8")
+        themes = self.run_update()
+        self.assertIs(themes["a"]["secondary"], True)
+        self.assertNotIn("secondary", themes["b"])
+        self.assertEqual(self.old["a"], themes["a"]["sha256"])
+        self.assertEqual("2020-01-01", themes["a"]["updatedAt"])
+        path.write_text('{"ids":[]}', encoding="utf8")
+        self.assertNotIn("secondary", self.run_update()["a"])
 
     def test_add_update_remove(self):
         self.gh.assets[f"a--{self.old['a']}.mscs"]["download_count"] = 7
