@@ -1,3 +1,18 @@
 {
-  "ids": []
+  "ids": [
+    "claude-opus-5-5-claude-duet.shuye",
+    "doubao-2.2-turbo.adagio",
+    "glm-5.4.interlude",
+    "grok-4.7.vinyl",
+    "hunyuan4.liner",
+    "liner-notes.gpt-6.2-sol.pressings",
+    "liubai.kimi-k3.1-pro.v3",
+    "liubai.minimax-m4.v3",
+    "liusheng.mimo-v2.6-pro",
+    "qwen4max.darkroom-ii",
+    "starline.gemini-4-neon",
+    "step5.inkisle.v3",
+    "submit-test.hgodlk",
+    "yinjian.v3.gemini-4-neon"
+  ]
 }
