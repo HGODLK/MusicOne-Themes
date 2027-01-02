@@ -76,8 +76,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7b02e34e3ad9e0749a518a75f216cc5576cbc9e1de49c3f3b0d007e093254b79",
-      "downloads": 64,
-      "weeklyDownloads": 60
+      "downloads": 66,
+      "weeklyDownloads": 62
     },
     {
       "id": "musicone.classic.lcd",
@@ -510,8 +510,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2027-01-02",
       "releaseSha256": "27b408d0c95ba5993264e3bb4792143b967a849899e3e26888c40930bb042a75",
-      "downloads": 18,
-      "weeklyDownloads": 18
+      "downloads": 19,
+      "weeklyDownloads": 19
     }
   ]
 }
