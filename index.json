@@ -24,8 +24,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "25f5ffef076a24da2f58208118ec614567a3fa8047d648b9a41e5a40ddee377e",
-      "downloads": 58,
-      "weeklyDownloads": 55
+      "downloads": 61,
+      "weeklyDownloads": 58
     },
     {
       "id": "neiye.claude-opus-5.5",
@@ -50,8 +50,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "83dc820ba02204a457a3344d6d40f2ea72d899cb08c575e0b59d67a840dc9af4",
-      "downloads": 34,
-      "weeklyDownloads": 32
+      "downloads": 38,
+      "weeklyDownloads": 36
     },
     {
       "id": "apple.fluid.gpt-6.3-astra-improved",
@@ -76,8 +76,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "7b02e34e3ad9e0749a518a75f216cc5576cbc9e1de49c3f3b0d007e093254b79",
-      "downloads": 70,
-      "weeklyDownloads": 66
+      "downloads": 75,
+      "weeklyDownloads": 71
     },
     {
       "id": "musicone.classic.lcd",
@@ -99,8 +99,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
       "releaseSha256": "504627b6c1dbf7a33c86b25b5488bd0e648e7d35d43b942b9b070656ca12624e",
-      "downloads": 48,
-      "weeklyDownloads": 46
+      "downloads": 51,
+      "weeklyDownloads": 49
     },
     {
       "id": "liusheng.mimo-v2.6-pro",
@@ -124,9 +124,10 @@
       "url": "themes/liusheng.mimo-v2.6-pro/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
+      "secondary": true,
       "releaseSha256": "8078f1bf2716588a880d3ffcb68f74b8a8db401f680b9197703a0be50e1cb517",
-      "downloads": 41,
-      "weeklyDownloads": 39
+      "downloads": 44,
+      "weeklyDownloads": 42
     },
     {
       "id": "liubai.minimax-m4.v3",
@@ -151,9 +152,10 @@
       "url": "themes/liubai.minimax-m4.v3/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
+      "secondary": true,
       "releaseSha256": "feee195f294ed77515d70a7441a30df466ede752b7dc218c0f72a77164d71cbc",
-      "downloads": 34,
-      "weeklyDownloads": 32
+      "downloads": 37,
+      "weeklyDownloads": 35
     },
     {
       "id": "claude-opus-5-5-claude-duet.shuye",
@@ -177,9 +179,10 @@
       "url": "themes/claude-opus-5-5-claude-duet.shuye/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
+      "secondary": true,
       "releaseSha256": "2bd98e69ed31958af8cb3bf9f0105fb81cdeb02fdd5b3621649fa860fd4a8d9f",
-      "downloads": 34,
-      "weeklyDownloads": 32
+      "downloads": 35,
+      "weeklyDownloads": 33
     },
     {
       "id": "liner-notes.gpt-6.2-sol.pressings",
@@ -203,9 +206,10 @@
       "url": "themes/liner-notes.gpt-6.2-sol.pressings/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
+      "secondary": true,
       "releaseSha256": "1095a9beeb84784d0c92d1dab6129fcd6b873643d0bf35279e281db749c978f2",
-      "downloads": 31,
-      "weeklyDownloads": 29
+      "downloads": 35,
+      "weeklyDownloads": 33
     },
     {
       "id": "yinjian.v3.gemini-4-neon",
@@ -229,9 +233,10 @@
       "url": "themes/yinjian.v3.gemini-4-neon/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
+      "secondary": true,
       "releaseSha256": "2e68de249e1366cad9300a14d32b9e7a24baaca8ba53803c54b776c3de11767e",
-      "downloads": 38,
-      "weeklyDownloads": 36
+      "downloads": 42,
+      "weeklyDownloads": 40
     },
     {
       "id": "qwen4max.darkroom-ii",
@@ -255,9 +260,10 @@
       "url": "themes/qwen4max.darkroom-ii/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
+      "secondary": true,
       "releaseSha256": "4ed217f3540c8f336f62daf9b7115f43688c4682f5eb8939da9693d342171f7e",
-      "downloads": 29,
-      "weeklyDownloads": 27
+      "downloads": 30,
+      "weeklyDownloads": 28
     },
     {
       "id": "liubai.kimi-k3.1-pro.v3",
@@ -281,9 +287,10 @@
       "url": "themes/liubai.kimi-k3.1-pro.v3/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
+      "secondary": true,
       "releaseSha256": "c84640aa061959d2109a34852499dc38c134ccf41cfe932da72de47f7e880541",
-      "downloads": 31,
-      "weeklyDownloads": 29
+      "downloads": 33,
+      "weeklyDownloads": 31
     },
     {
       "id": "glm-5.4.interlude",
@@ -307,9 +314,10 @@
       "url": "themes/glm-5.4.interlude/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
+      "secondary": true,
       "releaseSha256": "7e6458931dbc78bf011580157086ad831c8c23a192ae3ce662dc690529a6e09a",
-      "downloads": 29,
-      "weeklyDownloads": 27
+      "downloads": 30,
+      "weeklyDownloads": 28
     },
     {
       "id": "hunyuan4.liner",
@@ -333,9 +341,10 @@
       "url": "themes/hunyuan4.liner/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
+      "secondary": true,
       "releaseSha256": "89ca1d155d536557d79c67ce2c3b22835b1fdb47e5a1527034aac189a615bb52",
-      "downloads": 25,
-      "weeklyDownloads": 23
+      "downloads": 26,
+      "weeklyDownloads": 24
     },
     {
       "id": "doubao-2.2-turbo.adagio",
@@ -359,9 +368,10 @@
       "url": "themes/doubao-2.2-turbo.adagio/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
+      "secondary": true,
       "releaseSha256": "2a439c7333c7d2d38cf1c7f3d727a5abe5788c8d6f265aac9df57adce4702ebf",
-      "downloads": 28,
-      "weeklyDownloads": 26
+      "downloads": 29,
+      "weeklyDownloads": 27
     },
     {
       "id": "step5.inkisle.v3",
@@ -385,9 +395,10 @@
       "url": "themes/step5.inkisle.v3/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-21",
+      "secondary": true,
       "releaseSha256": "42a09caf64e51e0d31af748e97c36b84101ebf6a574d5a51c18b681e6cb8a28d",
-      "downloads": 33,
-      "weeklyDownloads": 31
+      "downloads": 34,
+      "weeklyDownloads": 32
     },
     {
       "id": "grok-4.7.vinyl",
@@ -408,9 +419,10 @@
       "url": "themes/grok-4.7.vinyl/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-26",
+      "secondary": true,
       "releaseSha256": "97cae7b1c932a9ecb016642238b8bf5bb6d8ff2736637f7cba077bd45a70d5e2",
-      "downloads": 74,
-      "weeklyDownloads": 73
+      "downloads": 79,
+      "weeklyDownloads": 78
     },
     {
       "id": "eclipse.claude-opus-5.6",
@@ -435,8 +447,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-30",
       "releaseSha256": "1abf224e37865cf8db1be8ecb22c40809f27134c7b48d091a2333ea4e851d3d7",
-      "downloads": 91,
-      "weeklyDownloads": 89
+      "downloads": 96,
+      "weeklyDownloads": 94
     },
     {
       "id": "stars.claude-opus-5.6",
@@ -461,8 +473,8 @@
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-29",
       "releaseSha256": "206a101602b35605440def30c799b53f7474fce0a11205a0ca38c1e20e4b81b9",
-      "downloads": 102,
-      "weeklyDownloads": 99
+      "downloads": 109,
+      "weeklyDownloads": 106
     },
     {
       "id": "submit-test.hgodlk",
@@ -483,9 +495,10 @@
       "url": "themes/submit-test.hgodlk/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2026-12-30",
+      "secondary": true,
       "releaseSha256": "af40f653f1ce9370c8475bdc6519724088a2474bea96bd2ea872105b2d8e682b",
-      "downloads": 14,
-      "weeklyDownloads": 14
+      "downloads": 17,
+      "weeklyDownloads": 17
     },
     {
       "id": "starline.gemini-4-neon",
@@ -509,9 +522,10 @@
       "url": "themes/starline.gemini-4-neon/package.mscs",
       "minAppVersion": "0.4.3",
       "updatedAt": "2027-01-02",
+      "secondary": true,
       "releaseSha256": "27b408d0c95ba5993264e3bb4792143b967a849899e3e26888c40930bb042a75",
-      "downloads": 25,
-      "weeklyDownloads": 25
+      "downloads": 31,
+      "weeklyDownloads": 31
     }
   ]
 }
